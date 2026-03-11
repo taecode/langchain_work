@@ -1,0 +1,27 @@
+[project]
+name = "langchain-work"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain==0.2.16",
+    "langchain-community==0.2.16",
+    "langchain-openai==0.1.23",
+    "langchain-chroma==0.1.3",
+    "python-dotenv==1.2.1",
+    "tqdm==4.67.1",
+    "gradio==4.44.0",
+    "huggingface-hub==0.25.2",
+    "ipykernel>=7.1.0",
+    "pypdf==4.3.1",
+    "bs4==0.0.2",
+    "transformers==4.44.2",
+    "tokenizers==0.19.1",
+    "langchain-huggingface==0.0.3",
+    "docx2txt>=0.9",
+    "pinecone<=5.0.0",
+    "langchain-pinecone>=0.1.3",
+    "streamlit>=1.38.0",
+    "pinecone-client>=5.0.1",
+]
